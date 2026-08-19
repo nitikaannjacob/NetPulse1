@@ -1,0 +1,6 @@
+{
+  "name": "NETPULSE Network Status",
+  "description": "Retro pixel-brutalist network status monitor, real-time performance diagnostics, and lab hotspot access system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
